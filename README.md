@@ -8,3 +8,6 @@ I build mechanical keyboards, and sometimes the tools around them. Soldering and
 
 **🤖 Claude Code**
 - [claude-mods](https://github.com/tiger42/claude-mods) - live bars for the 5-hour and weekly usage limits, a row showing which skills are loaded, and a color picker for the session color
+
+**🧩 Other projects**
+- [zensurenrechner.de](https://zensurenrechner.de) - a free grade calculator for teachers in Germany, with the official grading keys for Abitur and IHK exams, built with TypeScript and Nuxt
